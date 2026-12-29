@@ -6,7 +6,7 @@ Share classroom jobs fairly and randomly across the whole school year.
 
 Or grab the installer directly:
 
-- **Windows** — [ReinsRandomizer-Setup.exe](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer-Setup.exe) (~68 MB, Windows 10 and 11, 64-bit) — version 1.1.0
+- **Windows** — [ReinsRandomizer-Setup.exe](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer-Setup.exe) (~68 MB, Windows 10 and 11, 64-bit) — version 1.1.1
 - **Mac** — [ReinsRandomizer.dmg](https://github.com/reinthibaut/randomizer-download/releases/download/v1.0.0/ReinsRandomizer.dmg) (~180 MB, macOS 11+, Apple Silicon and Intel) — version 1.0.0
 - **Linux** — [ReinsRandomizer.AppImage](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer.AppImage) (~98 MB, any distro, no install) or
   [ReinsRandomizer.deb](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer.deb) (~69 MB, Ubuntu, Mint, Debian)
