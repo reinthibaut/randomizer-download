@@ -6,10 +6,10 @@ Share classroom jobs fairly and randomly across the whole school year.
 
 Or grab the installer directly:
 
-- **Windows** — [ReinsRandomizer-Setup.exe](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer-Setup.exe) (~80 MB, Windows 10 and 11, 64-bit) — version 1.0.0
-- **Mac** — [ReinsRandomizer.dmg](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer.dmg) (~170 MB, macOS 11+, Apple Silicon and Intel) — version 1.0.0
-- **Linux** — [ReinsRandomizer.AppImage](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer.AppImage) (any distro, no install) or
-  [ReinsRandomizer.deb](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer.deb) (Ubuntu, Mint, Debian)
+- **Windows** — [ReinsRandomizer-Setup.exe](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer-Setup.exe) (~68 MB, Windows 10 and 11, 64-bit) — version 1.1.1
+- **Mac** — [ReinsRandomizer.dmg](https://github.com/reinthibaut/randomizer-download/releases/download/v1.0.0/ReinsRandomizer.dmg) (~180 MB, macOS 11+, Apple Silicon and Intel) — version 1.0.0
+- **Linux** — [ReinsRandomizer.AppImage](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer.AppImage) (~98 MB, any distro, no install) or
+  [ReinsRandomizer.deb](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer.deb) (~69 MB, Ubuntu, Mint, Debian)
 
 ## What does it do?
 
@@ -17,8 +17,9 @@ You fill in once who is in the class and which jobs need sharing out. After that
 who does what — at random, but fairly: it keeps track of whose turn it has already been, so the
 same person doesn't always end up with the job nobody wants.
 
-**The app itself is in Dutch**, so the screen names below are the ones you'll actually see on
-the buttons:
+**The app comes in Dutch and English.** It starts in Dutch. To switch, click the gear in the top
+bar and pick English under **Taal** (language). The names below are the Dutch ones, with the
+English beside them. The Mac version is still 1.0.0, which is Dutch only and has the older look.
 
 - **Naam sets** (name sets) — lists of names, one per class for instance
 - **Taken** (tasks) — what needs sharing out, like wiping the board or taking the bins out
@@ -28,8 +29,9 @@ the buttons:
   exportable as a text file
 - **Groepen** (groups) — splits the class into small groups, with absences and reshuffling
 
-On **Tracking** the app remembers whose turn it has been and shares things out evenly. On
-**Puur willekeurig** (purely random) every pick stands on its own.
+Normally the app remembers whose turn it has been and shares things out evenly. If you'd rather it
+didn't, set **Hoe verdelen?** in the template to **Puur willekeurig** (purely random) and every
+pick stands on its own.
 
 ## Windows will show a warning — that's expected
 

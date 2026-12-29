@@ -23,11 +23,10 @@ This repo holds only the install page and the released installers.
 ## Language
 This page and README are in **English**, like cypher-download.
 
-The app's own interface is in **Dutch**, so the screen names quoted on the page (`Naam sets`,
-`Taken`, `Groepen`, `Volledig schema`, `Puur willekeurig`) are deliberately left in Dutch
-with an English gloss beside them. Translating those labels would mean the instructions no
-longer match the buttons people actually see. If the app is ever translated, update them here
-in the same commit.
+The app's own interface starts in **Dutch**, with English available in its settings. So the
+screen names quoted on the page (`Naam sets`, `Taken`, `Groepen`, `Volledig schema`,
+`Hoe verdelen?`, `Puur willekeurig`) are deliberately in Dutch with the English beside them,
+matching the buttons people see first. If a label changes in the app, update it here too.
 
 ## Rules
 - **This repo is public.** Never put keys, personal data, `.env` files, student names, or
@@ -38,6 +37,9 @@ in the same commit.
   across versions. electron-builder produces versioned names like
   `Rein's Randomizer-1.0.0-universal.dmg`, so they must be renamed before uploading. Getting
   this wrong breaks the download button silently — the page still looks fine.
+- The Mac link is pinned to the 1.0.0 release (`/releases/download/v1.0.0/ReinsRandomizer.dmg`),
+  because 1.1.1 has no Mac build. Never delete that release while the link points at it. When a
+  new `.dmg` is released, change the link back to `/releases/latest/download/`.
 - The `.deb` maintainer email lives in the source repo's `package.json` under
   `build.linux.maintainer` and is readable by anyone who downloads the package, so it uses
   the GitHub noreply address rather than a personal one. Building a `.deb` fails outright
