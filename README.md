@@ -7,7 +7,7 @@ Share classroom jobs fairly and randomly across the whole school year.
 Or grab the installer directly:
 
 - **Windows** — [ReinsRandomizer-Setup.exe](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer-Setup.exe) (~68 MB, Windows 10 and 11, 64-bit) — version 1.1.0
-- **Mac** — [ReinsRandomizer.dmg](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer.dmg) (~170 MB, macOS 11+, Apple Silicon and Intel) — version 1.1.0
+- **Mac** — [ReinsRandomizer.dmg](https://github.com/reinthibaut/randomizer-download/releases/download/v1.0.0/ReinsRandomizer.dmg) (~180 MB, macOS 11+, Apple Silicon and Intel) — version 1.0.0
 - **Linux** — [ReinsRandomizer.AppImage](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer.AppImage) (~98 MB, any distro, no install) or
   [ReinsRandomizer.deb](https://github.com/reinthibaut/randomizer-download/releases/latest/download/ReinsRandomizer.deb) (~69 MB, Ubuntu, Mint, Debian)
 
@@ -19,7 +19,7 @@ same person doesn't always end up with the job nobody wants.
 
 **The app comes in Dutch and English.** It starts in Dutch. To switch, click the gear in the top
 bar and pick English under **Taal** (language). The names below are the Dutch ones, with the
-English beside them:
+English beside them. The Mac version is still 1.0.0, which is Dutch only and has the older look.
 
 - **Naam sets** (name sets) — lists of names, one per class for instance
 - **Taken** (tasks) — what needs sharing out, like wiping the board or taking the bins out

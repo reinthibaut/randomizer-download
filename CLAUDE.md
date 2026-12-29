@@ -37,6 +37,9 @@ matching the buttons people see first. If a label changes in the app, update it 
   across versions. electron-builder produces versioned names like
   `Rein's Randomizer-1.0.0-universal.dmg`, so they must be renamed before uploading. Getting
   this wrong breaks the download button silently — the page still looks fine.
+- The Mac link is pinned to the 1.0.0 release (`/releases/download/v1.0.0/ReinsRandomizer.dmg`),
+  because 1.1.0 has no Mac build. Never delete that release while the link points at it. When a
+  new `.dmg` is released, change the link back to `/releases/latest/download/`.
 - The `.deb` maintainer email lives in the source repo's `package.json` under
   `build.linux.maintainer` and is readable by anyone who downloads the package, so it uses
   the GitHub noreply address rather than a personal one. Building a `.deb` fails outright
